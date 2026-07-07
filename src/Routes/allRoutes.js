@@ -12,9 +12,6 @@ import TaskDetails from "../pages/Tasks/TaskDetails";
 import TaskList from "../pages/Tasks/TaskList";
 import Kanbanboard from "../pages/Tasks/KanbanBoard";
 
-// Widgets
-import Widgets from '../pages/Widgets/Index';
-
 //AuthenticationInner pages
 import BasicSignIn from '../pages/AuthenticationInner/Login/BasicSignIn';
 import CoverSignIn from '../pages/AuthenticationInner/Login/CoverSignIn';
@@ -74,10 +71,6 @@ const authProtectedRoutes = [
 
   //Api Key
   { path: "/apps-api-key", component: <APIKey /> },
-
-
-  // Widgets
-  { path: "/widgets", component: <Widgets /> },
 
   //User Profile
   { path: "/profile", component: <UserProfile /> },
